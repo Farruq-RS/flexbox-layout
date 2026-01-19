@@ -1,0 +1,126 @@
+/* Global Styles */
+body {
+    background-color: rgb(249, 209, 209);
+    font-family: 'Times New Roman', Times, serif;
+    color: brown;
+    margin: 0; /* Remove default margin */
+    padding: 0; /* Remove default padding */
+}
+
+/*container for profile page */
+.profile-container {
+    width: 860px;
+    margin: 100px auto; /* Center the container horizontally */
+    border: 5px solid maroon;
+    padding: 50px;
+    box-sizing: border-box; /* Include padding and border in the element's total width */
+    background-color: lightcyan;
+}
+
+/*Headings*/
+h1, h2 {
+    color: maroon;
+    margin-bottom: 15px;
+    border: 1px dashed #a52a2a; /* temporary border to visualize the element's box */
+    padding: 10px; /*temporary padding inside headings */;
+}
+
+/*Paragraphs and Lists*/
+p {
+    line-height: 1.6;
+    margin-bottom: 20px;
+    border: 1px dashed #b54749; /* temporary border to visualize the element's box */
+    padding: 10px;
+}
+li {
+    margin-bottom: 8px;
+}
+
+/*Images and Captions*/
+img {
+    padding: 5px;
+    border: 2px solid maroon;
+    max-width: 100%;
+    height: auto;
+}
+figcaption {
+    color: brown; /* Caption text color */
+}
+
+/*Navigation Bar - Flex Container*/
+nav.navbar {
+    display: flex; /* Enable Flexbox */
+    flex-direction: row; /* Arrange items in a horizontal row */
+    justify-content: space-between; /* Distribute space between items evenly */
+    align-items: center; /* Center items vertically */
+    gap: 1rem; /* 1rem stands for the root element's font size. Adds space between items */
+    background-color: #fbcec9;
+    padding: 20px 20px;
+    border-radius: 2px;
+    margin-bottom: 30px;
+}
+nav.navbar a {
+    color: maroon;
+    text-decoration: none;
+    font-weight: 600; /* Semi-bold text */
+}
+
+/*Main Content - Flex container for cards*/
+main {
+    display: flex; /* Enable Flexbox */
+    flex-direction: row; /* Arrange cards in a horizontal row */
+    justify-content: space-between; /* Distribute space between cards evenly */
+    align-items: flex-start; /* Align cards to the top */
+    flex-wrap: wrap; /* Allow cards to wrap to the next line if needed */
+    gap: 20px; /* Space between cards */
+}
+
+/*Card Styles*/
+main section {
+    background-color: #fafafa;
+    border: 1px solid #ddd;
+    padding: 20px;
+    box-sizing: border-box; 
+    border-radius: 8px;
+    flex: 1 1 250px; /* Flex-grow, flex-shrink, flex-basis for responsive cards */
+    min-width: 220px; /* Minimum width for each card */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.6); /* Subtle shadow for depth */
+}
+
+/* Skills List - Flex container*/
+.skills-list {
+    display: flex; /* Enable Flexbox */
+    flex-direction: row; /* Arrange skills in a horizontal row */
+    flex-wrap: wrap; /* Allow skills to wrap to the next line if needed */
+    gap: 10px; /* Space between skill */
+    padding-left: 0;
+    margin: 0;
+}
+.skills-list span {
+    background-color: #ffe4e1;
+    color: brown;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: 500; /* Medium weight text */
+}
+
+/*Responsive Design*/
+@media (max-width: 700px) {
+    .profile-container {
+        width: 90%; /* Adjust container width on small screens */
+        margin: 50px auto; 
+        padding: 20px;
+    }
+    nav.navbar{
+        flex-direction: column; /* Stack cards vertically on small screens */
+        align-items: center; /* Center cards */
+        gap: 10px; /* Reduce gap between cards */
+    }
+    main {
+        flex-direction: column; /* Stack cards vertically */
+        gap: 30px;
+    }
+    main section {
+        max-width: 100%; /* Make cards take full width on small screens */
+    }
+}
